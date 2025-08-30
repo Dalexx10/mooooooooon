@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty like moon💗💗💗💗⭐❕</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      font-family: 'Georgia', serif;
+    }
+
+    .container {
+      position: relative;
+      width: 600px;
+      height: 500px;
+      text-align: center;
+    }
+
+    /* Imagen central */
+    .center-image {
+      width: 300px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: transform 1s;
+    }
+
+    .rotate {
+      transform: rotate(360deg);
+    }
+
+    /* Mensaje postal */
+    .postal-message {
+      position: absolute;
+      bottom: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 24px;
+      font-style: italic;
+      color: #ffd700;
+      opacity: 0;
+      transition: opacity 1s;
+      white-space: nowrap;
+    }
+
+    .show-message {
+      opacity: 1;
+    }
+
+    /* Estrellas */
+    .star {
+      position: absolute;
+      font-size: 40px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .star:hover {
+      transform: scale(1.3);
+    }
+
+    /* Posiciones de las estrellas */
+    .star1 { top: 10%; left: 5%; }
+    .star2 { top: 10%; right: 5%; }
+    .star3 { bottom: 10%; left: 5%; }
+    .star4 { bottom: 10%; right: 5%; }
+    .star5 { top: 50%; left: 0%; transform: translateY(-50%); }
+    .star6 { top: 50%; right: 0%; transform: translateY(-50%); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Estrellas con mensajes en onclick -->
+    <div class="star star1" onclick="alert('Eres super hermosa😭😭💗💗💗')">⭐</div>
+    <div class="star star2" onclick="alert('Me encantas mucho, eres asombrosa')">⭐</div>
+    <div class="star star3" onclick="alert('Al ver al cielo, pido que siempre estemos juntos, que podamos mirar la luna juntos 😭😭😭💗💗💗💗💗')">⭐</div>
+    <div class="star star4" onclick="alert('Eres la mejor novia del mundo 😭😭💗💗💗💗💗')">⭐</div>
+    <div class="star star5" onclick="alert('Eres valiente, inteligente y audaz, te amo mucho💗💗💗💗')">⭐</div>
+    <div class="star star6" onclick="alert('Eres el amor de mi vida💗💗💗💗')">⭐</div>
+
+    <!-- Imagen central -->
+    <img src="foto.JPEG" 
+         alt="Luna" 
+         class="center-image" 
+         onclick="girarImagen()">
+
+    <!-- Mensaje tipo postal -->
+    <div id="mensaje" class="postal-message">Hoy tome esta foto, se me hizo casí imposible no pensar en ti y en tu belleza, te la dedico, te amo muchisimoo😭😭😭💗💗💗💗💗</div>
+  </div>
+
+  <script>
+    function girarImagen() {
+      const img = document.querySelector('.center-image');
+      const mensaje = document.getElementById('mensaje');
+
+      img.classList.add('rotate');
+      mensaje.classList.add('show-message');
+
+      // Quitar rotación y mensaje después de 2 segundos
+      setTimeout(() => {
+        img.classList.remove('rotate');
+        mensaje.classList.remove('show-message');
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
+
